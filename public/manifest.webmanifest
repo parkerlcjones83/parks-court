@@ -1,0 +1,31 @@
+{
+  "name": "Parks' Court",
+  "short_name": "Parks' Court",
+  "description": "Parks Jones' Morning Sports HQ",
+  "start_url": "/parks-court/",
+  "scope": "/parks-court/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d12",
+  "theme_color": "#98002e",
+  "icons": [
+    {
+      "src": "/parks-court/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/parks-court/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/parks-court/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
