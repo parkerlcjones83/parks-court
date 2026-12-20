@@ -2,7 +2,7 @@
 
 Parks Jones' Morning Sports HQ — a dark-mode daily sports dashboard for Heat, Giannis, NBA, college football, NFL, and Carolina Hurricanes.
 
-Live site: [https://parkerlcjones83.github.io/parks-court/](https://parkerlcjones83.github.io/parks-court/)
+Live site: [https://parkerlcjones83.github.io/parks-court/](https://parkerlcjones83.github.io/parks-court/) — Parks' Court updates daily at 5:50 AM ET.
 
 ## Daily update
 
