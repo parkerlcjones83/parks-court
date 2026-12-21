@@ -481,7 +481,7 @@ export default function App() {
             </div>
           </div>
 
-          <h3>Saturday night scores</h3>
+          <h3>Sunday night scores</h3>
           <div className="table-wrap">
             <table>
               <thead>
@@ -498,7 +498,7 @@ export default function App() {
                     <td>
                       <strong>
                         {game.final}
-                        {game.overtime ? ' (OT)' : ''}
+                        {'overtime' in game && game.overtime ? ' (OT)' : ''}
                       </strong>
                     </td>
                     <td>{game.star}</td>
@@ -735,7 +735,7 @@ export default function App() {
             </div>
             <div className="stat-tile">
               <strong>1st</strong>
-              <div className="tile-label">Metro and NHL</div>
+              <div className="tile-label">in the East</div>
             </div>
           </div>
           <ul className="plain-list">
