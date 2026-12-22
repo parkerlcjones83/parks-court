@@ -228,7 +228,7 @@ export default function App() {
                 <div className="tile-label">Record</div>
               </div>
               <div className="stat-tile">
-                <strong>3rd</strong>
+                <strong>{dashboard.heat.eastRank.split(' ')[0]}</strong>
                 <div className="tile-label">in the East</div>
               </div>
               <div className="stat-tile">
