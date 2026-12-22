@@ -3,6 +3,7 @@ import { Links } from './components/Links'
 import {
   dashboard,
   tabs,
+  type InjuryRow,
   type StandingRow,
   type TabId,
 } from './data/dashboardData'
@@ -131,7 +132,7 @@ export default function App() {
           <div className="watch-grid">
             {dashboard.watchList.map((item) => (
               <article
-                className={`watch-item${item.featured ? ' featured' : ''}`}
+                className={`watch-item${'featured' in item && item.featured ? ' featured' : ''}`}
                 key={`${item.time}-${item.title}`}
               >
                 <div className="time">
@@ -227,7 +228,7 @@ export default function App() {
                 <div className="tile-label">Record</div>
               </div>
               <div className="stat-tile">
-                <strong>3rd</strong>
+                <strong>{dashboard.heat.eastRank.split(' ')[0]}</strong>
                 <div className="tile-label">in the East</div>
               </div>
               <div className="stat-tile">
@@ -263,7 +264,7 @@ export default function App() {
                   </tr>
                 </thead>
                 <tbody>
-                  {dashboard.heat.injuries.map((row) => (
+                  {(dashboard.heat.injuries as readonly InjuryRow[]).map((row) => (
                     <tr key={row.player}>
                       <td>{row.player}</td>
                       <td>
