@@ -482,7 +482,7 @@ export default function App() {
             </div>
           </div>
 
-          <h3>Sunday night scores</h3>
+          <h3>Last night's scores</h3>
           <div className="table-wrap">
             <table>
               <thead>
@@ -715,10 +715,7 @@ export default function App() {
           <article className="card canes-card">
             <p className="recap-title">{dashboard.canes.lastGame.headline}</p>
             <div className="muted">{dashboard.canes.lastGame.when}</div>
-            <p>
-              {dashboard.canes.lastGame.recap} Clutch finish, no cap — Gostisbehere
-              iced it with 12.9 seconds left.
-            </p>
+            <p>{dashboard.canes.lastGame.recap}</p>
             <Links links={dashboard.canes.lastGame.links} />
           </article>
           <div className="stat-grid" style={{ marginTop: 12 }}>
