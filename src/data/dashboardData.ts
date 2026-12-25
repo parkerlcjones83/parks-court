@@ -3,7 +3,7 @@
  *
  * Daily 5:50 AM ET updates should only need to edit this file.
  * Every number, name, date, and link below is from the verified
- * Thursday, December 24, 2026 morning briefing (ESPN).
+ * Friday, December 25, 2026 morning briefing (ESPN).
  * Do not invent stats, scores, players, or dates.
  */
 
@@ -137,25 +137,25 @@ export const dashboard = {
   meta: {
     appName: "Parks' Court",
     subtitle: "Parks Jones' Morning Sports HQ",
-    dateLabel: 'Thursday, December 24, 2026',
-    dateShort: 'Thu, Dec 24, 2026',
+    dateLabel: 'Friday, December 25, 2026',
+    dateShort: 'Fri, Dec 25, 2026',
     timezoneNote: 'All times Eastern (ET)',
     greeting:
-      "Yo Parks — Christmas Eve! Rough one for the Heat last night: Chicago rolled into Miami and won 143-110, ending the 13-game home winning streak. Giannis still dropped 28 and 9. Miami is 20-10 and still 2nd in the East, and the bounce-back is Christmas Day at Boston, 2:30 PM ET. No NBA games today. Let's go.",
+      "Yo Parks — Merry Christmas! It's Heat vs Celtics day. Miami is 20-10 and 2nd in the East, and they head to Boston today at 2:30 PM ET on ABC / ESPN. Last time out, Chicago won 143-110 on Wednesday and ended the 13-game home win streak. Giannis still dropped 28 and 9. No NBA games last night, so Wednesday's scores are the latest. Christmas slate is loaded. Let's go.",
     sourceNote:
-      'Scores, stats, schedules, standings, and injuries from ESPN, pulled Thursday morning. Injury statuses can change before tip.',
+      'Scores, stats, schedules, standings, and injuries from ESPN, pulled Friday morning. Injury statuses can change before tip.',
   },
 
   snapshot: [
     {
       label: 'Today',
-      value: 'Thu, Dec 24',
+      value: 'Fri, Dec 25',
       hint: '2026 · ET',
     },
     {
       label: 'Heat',
       value: '20-10',
-      hint: '2nd in East · Fri 2:30 PM ET at Celtics',
+      hint: '2nd in East · Today 2:30 PM ET at Celtics',
     },
     {
       label: 'Giannis',
@@ -171,29 +171,53 @@ export const dashboard = {
 
   watchList: [
     {
-      time: '2:30 PM',
-      sport: 'CFB',
-      title: 'Isleta New Mexico Bowl',
-      detail: 'Wyoming at Tulane',
+      time: '12:00 PM',
+      sport: 'NBA',
+      title: 'Spurs at Knicks',
+      detail: 'Christmas Day · ABC / ESPN',
     },
     {
-      time: '7:00 PM',
-      sport: 'CFB',
-      title: 'Sheraton Hawaiʻi Bowl',
-      detail: 'San Diego State at UNLV',
+      time: '1:00 PM',
+      sport: 'NFL',
+      title: 'Packers at Bears',
+      detail: 'Christmas Day',
+    },
+    {
+      time: '2:30 PM',
+      sport: 'NBA',
+      title: 'Heat at Celtics',
+      detail: 'Christmas Day · ABC / ESPN',
+      featured: true,
+    },
+    {
+      time: '4:30 PM',
+      sport: 'NFL',
+      title: 'Bills at Broncos',
+      detail: 'Christmas Day',
+    },
+    {
+      time: '5:00 PM',
+      sport: 'NBA',
+      title: '76ers at Lakers',
+      detail: 'Christmas Day · ABC / ESPN',
+    },
+    {
+      time: '8:00 PM',
+      sport: 'NBA',
+      title: 'Thunder at Timberwolves',
+      detail: 'Christmas Day · ABC / ESPN',
     },
     {
       time: '8:15 PM',
       sport: 'NFL',
-      title: 'Texans at Eagles',
-      detail: 'Week 16 opener',
-      featured: true,
+      title: 'Rams at Seahawks',
+      detail: 'Christmas Day',
     },
     {
-      time: 'All day',
+      time: '10:30 PM',
       sport: 'NBA',
-      title: 'No NBA games today',
-      detail: 'Christmas Day NBA slate is tomorrow',
+      title: 'Nuggets at Warriors',
+      detail: 'Christmas Day · ABC / ESPN',
     },
   ] satisfies WatchItem[],
 
@@ -212,15 +236,19 @@ export const dashboard = {
     vsEast: '13-5',
     lastGame: {
       headline: 'Bulls 143, Heat 110',
-      when: 'Wednesday, Dec 23 at Kaseya Center',
+      when: 'Wednesday, Dec 23 at Kaseya Center (Heat did not play Thursday)',
       recap:
         "Buddy Hield scored 25 points in 18 minutes off the bench, including six in an 11-second span early in the fourth, as Chicago beat Miami 143-110 and snapped the Heat's 13-game home winning streak. The Bulls outscored Miami 93-41 off the bench and shot 51-of-97 from the field and 21-of-41 from three. It was tied at 68 early in the third, then Chicago went on a 51-17 run. Giannis Antetokounmpo had 28 points and 9 rebounds for Miami. Klay Thompson scored 14, Tim Hardaway Jr. 13, Davion Mitchell 12 with 9 assists, and Pelle Larsson 11. Bam Adebayo had 4 points, 6 rebounds and 7 assists.",
       voice:
-        "Oof. Bulls dropped 143 on Miami and ended the 13-game home win streak. Giannis still went for 28 and 9, but Chicago's bench was cooking, 93-41. Heat are still 2nd in the East at 20-10. Christmas Day at Boston is the get-back.",
+        "Oof. Bulls dropped 143 on Miami Wednesday and ended the 13-game home win streak. Giannis still went for 28 and 9, but Chicago's bench was cooking, 93-41. Heat are still 2nd in the East at 20-10. Today at Boston, 2:30 PM ET, is the get-back.",
       links: [
         {
           label: 'Read the recap',
           href: 'https://www.espn.com/nba/recap?gameId=401910177',
+        },
+        {
+          label: 'Game highlights',
+          href: 'https://www.espn.com/video/clip/_/id/50870684/game-highlights',
         },
         {
           label: 'Giannis alley-oop',
@@ -293,7 +321,7 @@ export const dashboard = {
     ] satisfies PlayerAverage[],
     injuries: [],
     injuryNote:
-      "ESPN's NBA injury report Thursday morning does not list any Miami Heat players. Miami is not among the teams on that report.",
+      "ESPN's NBA injury report Friday morning does not list any Miami Heat players. Miami is not among the teams on that report. The Christmas Day preview also lists no Heat injuries. Boston lists Amari Williams out (teeth) for Friday's game against the Heat.",
     upcoming: [
       {
         date: 'Fri, Dec 25',
@@ -327,8 +355,29 @@ export const dashboard = {
         opponent: 'at New Orleans Pelicans (8-24)',
         tv: 'GCSEN',
       },
+      {
+        date: 'Tue, Jan 5',
+        time: '7:30 PM',
+        opponent: 'vs Memphis Grizzlies (21-11)',
+        tv: 'DAZN MEM',
+      },
     ] satisfies UpcomingGame[],
     news: [
+      {
+        text: 'Today is Christmas Day: Miami (20-10, 2nd in the East) plays at Boston (22-8, 1st in the East), 2:30 PM ET on ABC / ESPN.',
+        links: [
+          {
+            label: 'Heat-Celtics preview',
+            href: 'https://www.espn.com/nba/preview?gameId=401909098',
+          },
+        ],
+      },
+      {
+        text: 'Boston has won 10 straight and is 18-3 against Eastern Conference opponents. The Celtics are listed as 6.5-point favorites.',
+      },
+      {
+        text: 'Amari Williams (teeth) is out for Boston against the Heat. ESPN lists no Heat injuries.',
+      },
       {
         text: "Chicago beat Miami 143-110 on Wednesday and ended the Heat's 13-game home winning streak. The Bulls' bench outscored Miami's bench 93-41.",
         links: [
@@ -339,29 +388,23 @@ export const dashboard = {
         ],
       },
       {
-        text: 'Giannis scored 28 on 12-of-18 shooting, with 9 rebounds and 3 assists, in the loss.',
+        text: 'Giannis scored 28 on 12-of-18 shooting, with 9 rebounds and 3 assists, in that loss.',
       },
       {
-        text: 'Buddy Hield scored 25 off the bench for Chicago. Tre Jones had 15, and Leonard Miller had 14.',
-      },
-      {
-        text: 'The Heat are still 2nd in the East at 20-10, 2 games behind Boston (22-8), which has won 10 straight. Philadelphia is 3rd at 19-11.',
+        text: 'The Heat are still 2nd in the East at 20-10, 2 games behind Boston (22-8). Philadelphia is 3rd at 19-11.',
       },
       {
         text: 'Miami still leads the NBA in scoring at 118.5 points per game.',
       },
-      {
-        text: 'Next: Christmas Day at Boston, Friday, 2:30 PM ET on ABC / ESPN.',
-      },
     ] satisfies NewsItem[],
     eastContext:
-      "Heat sit 2nd in the East at 20-10, 2 games behind the 22-8 Celtics and ahead of the 19-11 76ers. Last 10: 7-3. Streak: L1. Boston has won 10 straight. Home record is 13-4 after Wednesday's loss ended the 13-game home winning streak.",
+      "Heat sit 2nd in the East at 20-10, 2 games behind the 22-8 Celtics and ahead of the 19-11 76ers. Last 10: 7-3. Streak: L1. Boston has won 10 straight. Home record is 13-4 after Wednesday's loss ended the 13-game home winning streak. The two teams meet today in Boston at 2:30 PM ET.",
   },
 
   giannis: {
     name: 'Giannis Antetokounmpo',
     teamLine: 'Miami Heat · No. 7',
-    nextGame: 'Friday at Boston, 2:30 PM ET',
+    nextGame: 'Today at Boston, 2:30 PM ET',
     averages: {
       ppg: 27.4,
       ppgRank: 'through 28 games',
@@ -448,7 +491,7 @@ export const dashboard = {
         text: 'Season line through 28 games: 27.4 PPG, 12.6 RPG, 5.3 APG, 60.1% from the field.',
       },
       {
-        text: 'Next game: Friday at Boston, 2:30 PM ET.',
+        text: 'Next game: today at Boston, 2:30 PM ET.',
       },
     ] satisfies NewsItem[],
   },
@@ -583,6 +626,9 @@ export const dashboard = {
     ] satisfies ScoreLine[],
     saturdayNotes: [
       {
+        text: 'No NBA games were played Thursday, Dec 24. The latest scores are from Wednesday, Dec 23.',
+      },
+      {
         text: "Bulls rolled past the Heat 143-110 and snapped Miami's 13-game home winning streak.",
         links: [
           {
@@ -622,7 +668,19 @@ export const dashboard = {
         text: 'Jayson Tatum scored 26 as Boston beat Portland 107-104 in overtime and won its 10th straight.',
       },
       {
-        text: 'Brandon Miller scored 35 as Charlotte beat Orlando 129-114.',
+        text: 'Christmas Day preview.',
+        links: [
+          {
+            label: 'Christmas Day preview',
+            href: 'https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats',
+          },
+        ],
+      },
+      {
+        text: "Luka Doncic is out for Friday's game against the 76ers with a right quad contusion.",
+      },
+      {
+        text: 'Karl-Anthony Towns agreed to a four-year, $220 million extension with the Knicks.',
       },
     ] satisfies NewsItem[],
     lastNightScorers: [
@@ -633,11 +691,11 @@ export const dashboard = {
       { name: 'Lauri Markkanen', team: 'UTAH', value: 30, unit: 'PTS', note: 'Win at New York' },
     ] satisfies ScorerRow[],
     seasonLeaders: [
-      { name: 'Luka Doncic', team: 'LAL', value: 36.0, unit: 'PPG', note: '24 PTS, 8 AST Wednesday vs Denver' },
+      { name: 'Luka Doncic', team: 'LAL', value: 36.0, unit: 'PPG', note: 'out Friday vs 76ers, right quad' },
       { name: 'Victor Wembanyama', team: 'SA', value: 31.6, unit: 'PPG', note: '25 PTS, 16 REB Wednesday at Brooklyn' },
       { name: 'Shai Gilgeous-Alexander', team: 'OKC', value: 30.5, unit: 'PPG', note: '20 PTS Wednesday at New Orleans' },
+      { name: 'Jayson Tatum', team: 'BOS', value: 27.7, unit: 'PPG', note: '26 PTS Wednesday vs Portland' },
       { name: 'Giannis Antetokounmpo', team: 'MIA', value: 27.4, unit: 'PPG', note: '28 PTS, 9 REB Wednesday vs Bulls' },
-      { name: 'Jayson Tatum', team: 'BOS', value: 27.2, unit: 'PPG', note: '26 PTS Wednesday vs Portland' },
     ] satisfies ScorerRow[],
     starWatch: [
       {
@@ -646,7 +704,7 @@ export const dashboard = {
         ppg: 27.4,
         rpg: 12.6,
         apg: 5.3,
-        latest: 'Wed: 28 PTS, 9 REB, 3 AST in a 143-110 loss vs Bulls',
+        latest: 'Wed: 28 PTS, 9 REB, 3 AST in a 143-110 loss vs Bulls. Plays at Boston today, 2:30 PM ET.',
         featured: true,
       },
       {
@@ -655,7 +713,7 @@ export const dashboard = {
         ppg: 36.0,
         rpg: 6.5,
         apg: 7.8,
-        latest: "Wed: 24 PTS, 2 REB, 8 AST in a 132-110 loss vs Denver; day-to-day, right quad contusion",
+        latest: 'Wed: 24 PTS, 2 REB, 8 AST in a 132-110 loss vs Denver; ruled out Friday vs 76ers, right quad',
       },
       {
         name: 'Stephen Curry',
@@ -663,7 +721,7 @@ export const dashboard = {
         ppg: 29.1,
         rpg: 3.9,
         apg: 4.1,
-        latest: 'Wed: 32 PTS, 10 REB in a 114-109 loss at Clippers; reached 27,000 career points',
+        latest: 'Wed: 32 PTS, 10 REB in a 114-109 loss at Clippers; questionable Friday vs Denver, elbow',
       },
       {
         name: 'Shai Gilgeous-Alexander',
@@ -676,8 +734,8 @@ export const dashboard = {
       {
         name: 'Jayson Tatum',
         team: 'BOS',
-        ppg: 27.2,
-        rpg: 7.5,
+        ppg: 27.7,
+        rpg: 7.1,
         apg: 6.8,
         latest: 'Wed: 26 PTS, 6 REB, 4 AST in a 107-104 OT win vs Portland',
       },
@@ -686,7 +744,7 @@ export const dashboard = {
         team: 'SA',
         ppg: 31.6,
         rpg: 12.7,
-        apg: 2.9,
+        apg: 3.0,
         latest: 'Wed: 25 PTS, 16 REB in a 94-90 win at Brooklyn',
       },
       {
@@ -695,7 +753,7 @@ export const dashboard = {
         ppg: 17.8,
         rpg: 6.4,
         apg: 6.5,
-        latest: 'Did not play Wednesday vs Houston (back), listed out',
+        latest: 'Did not play Wednesday vs Houston (back); probable Friday at Lakers',
       },
       {
         name: 'Nikola Jokic',
@@ -715,42 +773,70 @@ export const dashboard = {
       },
     ] satisfies StarWatchRow[],
     injuries: [
-      { player: 'LeBron James (PHI)', status: 'OUT', detail: 'Back; did not play Wednesday vs Houston' },
       {
         player: 'Luka Doncic (LAL)',
+        status: 'OUT',
+        detail: 'Right quad contusion; ruled out for Friday vs 76ers',
+      },
+      {
+        player: 'Stephen Curry (GS)',
         status: 'QUESTIONABLE',
-        detail: 'Day-to-day, right quad contusion; left Wednesday\'s game',
+        detail: 'Elbow; questionable for Friday vs Denver',
+      },
+      {
+        player: 'LeBron James (PHI)',
+        status: 'PROBABLE',
+        detail: 'Back; probable for Friday at Lakers',
       },
       {
         player: 'Joel Embiid (PHI)',
         status: 'OUT',
         detail: 'Left ankle sprain/bone bruise; re-evaluation in one week',
       },
-      { player: 'Anthony Edwards (MIN)', status: 'OUT', detail: 'Knee' },
+      {
+        player: 'Anthony Edwards (MIN)',
+        status: 'OUT',
+        detail: 'Knee; aiming for a mid-to-late January return',
+      },
       { player: 'Anthony Davis (WSH)', status: 'OUT', detail: 'Back; ruled out Wednesday vs Cleveland' },
       { player: 'Ja Morant (POR)', status: 'OUT', detail: 'Nose; out Wednesday vs Boston' },
-      { player: 'Kyrie Irving (DAL)', status: 'OUT', detail: 'Knee; was out for Tuesday and Wednesday' },
+      { player: 'Kyrie Irving (DAL)', status: 'OUT', detail: 'Knee' },
       {
         player: 'Damian Lillard (POR)',
         status: 'OUT',
         detail: 'Calf; awaiting clearance from the NBA fitness-to-play panel',
       },
+      {
+        player: 'Amari Williams (BOS)',
+        status: 'OUT',
+        detail: 'Teeth; out for Friday vs Heat',
+      },
     ] satisfies InjuryRow[],
     todayGames: [
-      { time: 'Fri 12:00 PM', matchup: 'Spurs at Knicks · ABC / ESPN · Christmas Day' },
+      { time: '12:00 PM', matchup: 'Spurs at Knicks · ABC / ESPN · Christmas Day' },
       {
-        time: 'Fri 2:30 PM',
+        time: '2:30 PM',
         matchup: 'Heat at Celtics · ABC / ESPN · Christmas Day',
         featured: true,
       },
-      { time: 'Fri 5:00 PM', matchup: '76ers at Lakers · ABC / ESPN · Christmas Day' },
-      { time: 'Fri 8:00 PM', matchup: 'Thunder at Timberwolves · ABC / ESPN · Christmas Day' },
-      { time: 'Fri 10:30 PM', matchup: 'Nuggets at Warriors · ABC / ESPN · Christmas Day' },
+      { time: '5:00 PM', matchup: '76ers at Lakers · ABC / ESPN · Christmas Day' },
+      { time: '8:00 PM', matchup: 'Thunder at Timberwolves · ABC / ESPN · Christmas Day' },
+      { time: '10:30 PM', matchup: 'Nuggets at Warriors · ABC / ESPN · Christmas Day' },
     ],
   },
 
   cfb: {
     games: [
+      {
+        round: 'New Mexico Bowl (Thu)',
+        final: 'Wyoming 34, Tulane 26',
+        story: 'Landon Sims had 3 total TDs',
+      },
+      {
+        round: 'Hawaiʻi Bowl (Thu)',
+        final: 'UNLV 47, San Diego State 25',
+        story: 'Jackson Arnold threw 4 TDs and ran for 119 yards',
+      },
       {
         round: 'New Orleans Bowl (Wed)',
         final: 'Louisiana 31, Jacksonville State 25',
@@ -798,13 +884,28 @@ export const dashboard = {
       'BYU vs Georgia (Jan 1)',
       'Texas vs Wake Forest (Jan 1)',
     ],
-    byes: 'Wednesday bowls: Louisiana beat Jacksonville State 31-25, Air Force beat UTSA 31-7, Stanford beat Oregon State 50-35, and New Mexico beat Liberty 34-20. Today: Isleta New Mexico Bowl, Wyoming at Tulane, 2:30 PM ET; Sheraton Hawaiʻi Bowl, San Diego State at UNLV, 7:00 PM ET.',
-    links: [] satisfies LinkRef[],
+    byes: "No college football games today. Saturday bowls: Pinstripe Bowl, Virginia at Northwestern, 12:00 PM ET; Fenway Bowl, James Madison at Pittsburgh, 2:00 PM ET; Duke's Mayo Bowl, Illinois at North Carolina, 3:30 PM ET; 68 Ventures Bowl, Marshall at Central Michigan, 5:30 PM ET; Cactus Bowl, Minnesota at UCF, 7:30 PM ET.",
+    links: [
+      {
+        label: 'Wyoming-Tulane highlights',
+        href: 'https://www.espn.com/video/clip/_/id/50875450/full-highlights',
+      },
+      {
+        label: 'UNLV-San Diego State highlights',
+        href: 'https://www.espn.com/video/clip/_/id/50876807/full-highlights',
+      },
+    ] satisfies LinkRef[],
   },
 
   nfl: {
     weekLabel: 'Week 16',
     games: [
+      {
+        date: 'Thu, Dec 24',
+        matchup: 'Texans at Eagles',
+        final: 'HOU 17, PHI 13',
+        note: 'C.J. Stroud to Marvin Harrison Jr., 29-yard TD with 46 seconds left',
+      },
       {
         date: 'Mon, Dec 21',
         matchup: 'Patriots at Chiefs',
@@ -835,44 +936,38 @@ export const dashboard = {
         final: 'DET 27, MIN 24',
         note: 'Lions improve to 11-3',
       },
-      {
-        date: 'Sun, Dec 20',
-        matchup: 'Broncos at Raiders',
-        final: 'DEN 31, LV 30',
-        note: 'Broncos improve to 11-3',
-      },
     ] satisfies NflGame[],
     notes: [
       {
-        text: 'No NFL games Wednesday. Week 16 starts tonight, Christmas Eve: Texans at Eagles, 8:15 PM ET.',
-      },
-      {
-        text: 'Last result remains Monday, Dec 21: Patriots 23, Chiefs 20.',
+        text: "Texans beat Eagles 17-13 on Thursday night in the rain. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left, and Houston batted down Tanner McKee's last pass in the end zone. Stroud was 16-of-28 for 114 yards and 2 TDs. Harrison had 6 catches for 66 yards and a TD. Texans are 6-9. Eagles are 4-11.",
         links: [
           {
-            label: 'Patriots-Chiefs highlights',
-            href: 'https://www.espn.com/video/clip/_/id/50854866/devito-pats-storm-back-stun-chiefs-stay-afc-playoff-race',
+            label: 'Stroud TD to Harrison Jr.',
+            href: 'https://www.espn.com/video/clip/_/id/50876950/texans-take-late-lead-cj-stroud-clutch-td-marvin-harrison-jr',
+          },
+          {
+            label: 'Texans deny Eagles final play',
+            href: 'https://www.espn.com/video/clip/_/id/50876995/texans-deny-eagles-final-play-survive-christmas-eve',
           },
         ],
       },
       {
-        text: 'Christmas Day: Packers at Bears, 1:00 PM ET; Bills at Broncos, 4:30 PM ET; Rams at Seahawks, 8:15 PM ET.',
+        text: 'Christmas Day: Packers (8-6) at Bears (11-3), 1:00 PM ET; Bills (12-2) at Broncos (11-3), 4:30 PM ET; Rams (8-6) at Seahawks (9-5), 8:15 PM ET.',
       },
       {
         text: 'Division titles clinched: Bills, Jaguars, 49ers and Panthers.',
       },
       {
-        text: 'Eliminated: Texans, Raiders, Jets, Ravens, Colts, Titans, Chargers, Dolphins, Buccaneers, Cowboys, Falcons, Cardinals, Saints, Eagles. That is 14 teams.',
+        text: 'Eliminated: Texans, Raiders, Jets, Ravens, Colts, Titans, Chargers, Dolphins, Buccaneers, Cowboys, Falcons, Cardinals, Saints, Eagles.',
       },
       {
         text: "San Francisco is 13-1, best in the NFL. Buffalo is 12-2 and the AFC's top seed.",
       },
       {
-        text: 'Injury watch: Patriots QB Drake Maye is out (fibula). Bengals QB Joe Burrow (ribs), Jaguars QB Trevor Lawrence (concussion), Lions WR Amon-Ra St. Brown (ribs) and Falcons RB Bijan Robinson (knee) are questionable.',
+        text: 'Injury watch: Patriots QB Drake Maye is out (fibula). Lions WR Amon-Ra St. Brown (broken rib) and Falcons RB Bijan Robinson (knee) are questionable. Bengals QB Joe Burrow (ribs) has no injury designation for Saturday at the Colts. Jaguars QB Trevor Lawrence cleared concussion protocol and will start Sunday at Dallas.',
       },
     ] satisfies NewsItem[],
     today: [
-      { time: 'Thu 8:15 PM', detail: 'Texans at Eagles · Week 16 opener' },
       { time: 'Fri 1:00 PM', detail: 'Packers at Bears · Christmas Day' },
       { time: 'Fri 4:30 PM', detail: 'Bills at Broncos · Christmas Day' },
       { time: 'Fri 8:15 PM', detail: 'Rams at Seahawks · Christmas Day' },
@@ -894,7 +989,7 @@ export const dashboard = {
   canes: {
     lastGame: {
       headline: 'Golden Knights 4, Hurricanes 1',
-      when: 'Monday, Dec 21 (Canes did not play Tuesday or Wednesday)',
+      when: 'Monday, Dec 21 (Canes did not play Tuesday, Wednesday, Thursday, or Friday)',
       recap:
         "Mitch Marner scored twice as Vegas beat Carolina 4-1 in the Stanley Cup Final rematch. Vegas scored three goals in the first 10 minutes. Seth Jarvis scored Carolina's only goal, on the power play in the third period. Adin Hill made 34 saves.",
       links: [
@@ -922,7 +1017,7 @@ export const dashboard = {
       line: '19 goals this season; 1 assist Monday at Vegas',
     },
     injuries: [
-      "ESPN's NHL injury report Thursday morning does not list the Carolina Hurricanes",
+      "ESPN's NHL injury report Friday morning does not list the Carolina Hurricanes",
     ],
     nextGame: 'Saturday, Dec 26 vs Pittsburgh, 7:00 PM ET',
   },
