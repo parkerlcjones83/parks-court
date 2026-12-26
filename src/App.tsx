@@ -299,7 +299,7 @@ export default function App() {
                       <td>{game.time}</td>
                       <td>
                         {game.opponent}
-                        {game.note ? ` · ${game.note}` : ''}
+                        {'note' in game && game.note ? ` · ${game.note}` : ''}
                       </td>
                       <td>{game.tv}</td>
                     </tr>
@@ -445,7 +445,7 @@ export default function App() {
                   aria-pressed={scorerMode === 'lastNight'}
                   onClick={() => setScorerMode('lastNight')}
                 >
-                  Wed, Dec 23
+                  Fri, Dec 25
                 </button>
                 <button
                   type="button"
@@ -482,7 +482,7 @@ export default function App() {
             </div>
           </div>
 
-          <h3>Most recent scores (Wed, Dec 23)</h3>
+          <h3>Most recent scores (Fri, Dec 25)</h3>
           <div className="table-wrap">
             <table>
               <thead>
