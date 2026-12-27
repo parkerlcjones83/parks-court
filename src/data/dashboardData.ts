@@ -3,7 +3,7 @@
  *
  * Daily 5:50 AM ET updates should only need to edit this file.
  * Every number, name, date, and link below is from the verified
- * Saturday, December 26, 2026 morning briefing (ESPN).
+ * Sunday, December 27, 2026 morning briefing (ESPN).
  * Do not invent stats, scores, players, or dates.
  */
 
@@ -137,25 +137,25 @@ export const dashboard = {
   meta: {
     appName: "Parks' Court",
     subtitle: "Parks Jones' Morning Sports HQ",
-    dateLabel: 'Saturday, December 26, 2026',
-    dateShort: 'Sat, Dec 26, 2026',
+    dateLabel: 'Sunday, December 27, 2026',
+    dateShort: 'Sun, Dec 27, 2026',
     timezoneNote: 'All times Eastern (ET)',
     greeting:
-      "Yo Parks — rough Christmas for the Heat. Boston blew out Miami 131-85, and the Celtics stretched their win streak to 11. Giannis still led the Heat with 21 points and 7 rebounds. Miami is 20-11 and 3rd in the East, tied with Philly at 20-11. Next up: Hornets at home Sunday, 6:00 PM ET. The Canes host the Penguins tonight at 7:00 PM ET. Let's bounce back.",
+      "Yo Parks — bounce-back day for the Heat. Miami is still 20-11 and 3rd in the East after that Christmas loss at Boston, and the Hornets come to town tonight at 6:00 PM ET. Giannis is rolling into it at 27.2 points and 12.4 rebounds a game. The Canes cooked Pittsburgh 8-2 last night and are 28-6-3, first in the NHL with 59 points. Let's get it.",
     sourceNote:
-      'Scores, stats, schedules, standings, and injuries from ESPN, pulled Saturday morning. Injury statuses can change before tip.',
+      'Scores, stats, schedules, standings, and injuries from ESPN, pulled Sunday morning. Injury statuses can change before tip.',
   },
 
   snapshot: [
     {
       label: 'Today',
-      value: 'Sat, Dec 26',
+      value: 'Sun, Dec 27',
       hint: '2026 · ET',
     },
     {
       label: 'Heat',
       value: '20-11',
-      hint: '3rd in East · Sun 6:00 PM ET vs Hornets',
+      hint: '3rd in East · Tonight 6:00 PM ET vs Hornets',
     },
     {
       label: 'Giannis',
@@ -164,77 +164,53 @@ export const dashboard = {
     },
     {
       label: 'Canes',
-      value: '27-6-3',
-      hint: 'Tonight 7:00 PM ET vs Penguins',
+      value: '28-6-3',
+      hint: 'Beat Penguins 8-2 · Mon 7:00 PM ET vs Lightning',
     },
   ] satisfies SnapshotChip[],
 
   watchList: [
     {
-      time: '12:00 PM',
-      sport: 'CFB',
-      title: 'Pinstripe Bowl: Virginia vs Northwestern',
-      detail: 'ABC',
-    },
-    {
       time: '1:00 PM',
-      sport: 'NBA',
-      title: 'Trail Blazers at Wizards',
-      detail: 'League Pass',
-    },
-    {
-      time: '2:00 PM',
-      sport: 'CFB',
-      title: 'Fenway Bowl: James Madison vs Pittsburgh',
-      detail: 'ESPN',
-    },
-    {
-      time: '3:30 PM',
-      sport: 'CFB',
-      title: "Duke's Mayo Bowl: Illinois vs North Carolina",
-      detail: 'ABC',
-    },
-    {
-      time: '3:30 PM',
-      sport: 'NBA',
-      title: 'Hornets at Hawks',
-      detail: 'League Pass',
-    },
-    {
-      time: '4:30 PM',
       sport: 'NFL',
-      title: 'Bengals at Colts',
-      detail: 'NFL Network',
+      title: 'Week 16 early games, including Panthers at Steelers',
+      detail: 'CBS / Fox',
     },
     {
-      time: '5:30 PM',
-      sport: 'CFB',
-      title: '68 Ventures Bowl: Marshall vs Central Michigan',
-      detail: 'ESPN',
+      time: '3:30 PM',
+      sport: 'NBA',
+      title: 'Thunder at Rockets',
+      detail: 'League Pass',
     },
     {
-      time: '7:00 PM',
-      sport: 'NHL',
-      title: 'Penguins at Hurricanes',
-      detail: 'ESPN+ / CARNHL',
+      time: '4:25 PM',
+      sport: 'NFL',
+      title: '49ers at Chiefs',
+      detail: 'CBS',
+    },
+    {
+      time: '6:00 PM',
+      sport: 'NBA',
+      title: 'Hornets at Heat',
+      detail: 'League Pass',
       featured: true,
     },
     {
-      time: '7:30 PM',
-      sport: 'CFB',
-      title: 'Cactus Bowl: Minnesota vs UCF',
-      detail: 'ABC',
-    },
-    {
-      time: '8:00 PM',
+      time: '8:20 PM',
       sport: 'NFL',
-      title: 'Commanders at Vikings',
-      detail: 'NFL Network',
+      title: 'Jaguars at Cowboys',
+      detail: 'NBC',
     },
     {
-      time: '8:00 PM',
+      time: '8:30 PM',
       sport: 'NBA',
-      title: 'Suns at Mavericks',
+      title: 'Timberwolves at Warriors',
+      detail: 'League Pass',
+    },
+    {
+      time: '9:00 PM',
+      sport: 'NBA',
+      title: 'Grizzlies at Lakers',
       detail: 'NBA TV',
     },
   ] satisfies WatchItem[],
@@ -335,7 +311,7 @@ export const dashboard = {
     ] satisfies PlayerAverage[],
     injuries: [],
     injuryNote:
-      "ESPN's NBA injury report Saturday morning does not list any Miami Heat players. Miami is not among the teams on that report.",
+      "ESPN's NBA injury report Sunday morning does not list any Miami Heat players. Miami is not among the teams on that report.",
     upcoming: [
       {
         date: 'Sun, Dec 27',
@@ -411,17 +387,17 @@ export const dashboard = {
         text: 'The Heat are scoring 117.4 points per game, 2nd in the NBA behind Houston (118.2).',
       },
       {
-        text: 'Next up: Charlotte at Miami on Sunday, 6:00 PM ET.',
+        text: 'Today: Charlotte at Miami, 6:00 PM ET. The Hornets are 12-18 and have won three straight, including 111-107 at Atlanta on Saturday.',
       },
     ] satisfies NewsItem[],
     eastContext:
-      'Heat sit 3rd in the East at 20-11, 3 games behind the 23-8 Celtics. Philadelphia is also 20-11 and holds 2nd. Last 10: 6-4. Streak: L2. Boston has won 11 straight regular-season games. Miami hosts Charlotte on Sunday at 6:00 PM ET.',
+      'Heat sit 3rd in the East at 20-11, 3 games behind the 23-8 Celtics. Philadelphia is also 20-11 and holds 2nd. Last 10: 6-4. Streak: L2. Boston has won 11 straight regular-season games. Miami hosts Charlotte today at 6:00 PM ET.',
   },
 
   giannis: {
     name: 'Giannis Antetokounmpo',
     teamLine: 'Miami Heat · No. 7',
-    nextGame: 'Sunday vs Charlotte, 6:00 PM ET',
+    nextGame: 'Today vs Charlotte, 6:00 PM ET',
     averages: {
       ppg: 27.2,
       ppgRank: 'through 29 games',
@@ -508,7 +484,7 @@ export const dashboard = {
         text: 'Season line through 29 games: 27.2 PPG, 12.4 RPG, 5.1 APG, 59.7% from the field.',
       },
       {
-        text: 'Next game: Sunday vs Charlotte, 6:00 PM ET.',
+        text: 'Next game: today vs Charlotte, 6:00 PM ET.',
       },
     ] satisfies NewsItem[],
   },
@@ -526,17 +502,17 @@ export const dashboard = {
         last10: '6-4',
         heat: true,
       },
-      { rank: 4, team: 'Hawks', record: '18-11', gb: '4', streak: 'W1', last10: '5-5' },
-      { rank: 5, team: 'Pistons', record: '17-13', gb: '5.5', streak: 'L1', last10: '4-6' },
-      { rank: 6, team: 'Magic', record: '15-14', gb: '7', streak: 'L1', last10: '6-4' },
+      { rank: 4, team: 'Hawks', record: '18-12', gb: '4.5', streak: 'L1', last10: '5-5' },
+      { rank: 5, team: 'Pistons', record: '18-13', gb: '5', streak: 'W1', last10: '4-6' },
+      { rank: 6, team: 'Magic', record: '16-14', gb: '6.5', streak: 'W1', last10: '6-4' },
       { rank: 7, team: 'Knicks', record: '15-16', gb: '8', streak: 'L4', last10: '3-7' },
       { rank: 8, team: 'Cavaliers', record: '14-17', gb: '9', streak: 'W3', last10: '5-5' },
-      { rank: 9, team: 'Bulls', record: '13-17', gb: '9.5', streak: 'W1', last10: '5-5' },
-      { rank: 10, team: 'Pacers', record: '13-17', gb: '9.5', streak: 'W1', last10: '7-3' },
-      { rank: 11, team: 'Raptors', record: '12-18', gb: '10.5', streak: 'L2', last10: '4-6' },
-      { rank: 12, team: 'Hornets', record: '11-18', gb: '11', streak: 'W2', last10: '6-4' },
-      { rank: 13, team: 'Nets', record: '11-19', gb: '11.5', streak: 'L1', last10: '6-4' },
-      { rank: 14, team: 'Wizards', record: '11-20', gb: '12', streak: 'L1', last10: '4-6' },
+      { rank: 9, team: 'Pacers', record: '14-17', gb: '9', streak: 'W2', last10: '7-3' },
+      { rank: 10, team: 'Bulls', record: '13-18', gb: '10', streak: 'L1', last10: '5-5' },
+      { rank: 11, team: 'Hornets', record: '12-18', gb: '10.5', streak: 'W3', last10: '7-3' },
+      { rank: 12, team: 'Raptors', record: '12-19', gb: '11', streak: 'L3', last10: '4-6' },
+      { rank: 13, team: 'Nets', record: '12-19', gb: '11', streak: 'W1', last10: '6-4' },
+      { rank: 14, team: 'Wizards', record: '12-20', gb: '11.5', streak: 'W1', last10: '5-5' },
       {
         rank: 15,
         team: 'Bucks',
@@ -551,110 +527,125 @@ export const dashboard = {
       { rank: 1, team: 'Spurs', record: '27-6', gb: '-', streak: 'W4', last10: '9-1' },
       { rank: 2, team: 'Lakers', record: '23-8', gb: '3', streak: 'L2', last10: '7-3' },
       { rank: 3, team: 'Rockets', record: '22-8', gb: '3.5', streak: 'W1', last10: '7-3' },
-      { rank: 4, team: 'Timberwolves', record: '21-11', gb: '5.5', streak: 'L1', last10: '5-5' },
-      { rank: 5, team: 'Grizzlies', record: '21-11', gb: '5.5', streak: 'W2', last10: '6-4' },
-      { rank: 6, team: 'Mavericks', record: '18-11', gb: '7', streak: 'W3', last10: '6-4' },
+      { rank: 4, team: 'Grizzlies', record: '22-11', gb: '5', streak: 'W3', last10: '7-3' },
+      { rank: 5, team: 'Timberwolves', record: '21-11', gb: '5.5', streak: 'L1', last10: '5-5' },
+      { rank: 6, team: 'Mavericks', record: '19-11', gb: '6.5', streak: 'W4', last10: '7-3' },
       { rank: 7, team: 'Nuggets', record: '17-12', gb: '8', streak: 'W3', last10: '6-4' },
-      { rank: 8, team: 'Trail Blazers', record: '17-13', gb: '8.5', streak: 'L2', last10: '3-7' },
+      { rank: 8, team: 'Trail Blazers', record: '17-14', gb: '9', streak: 'L3', last10: '3-7' },
       { rank: 9, team: 'Thunder', record: '17-14', gb: '9', streak: 'W2', last10: '6-4' },
-      { rank: 10, team: 'Suns', record: '15-15', gb: '10.5', streak: 'L1', last10: '6-4' },
-      { rank: 11, team: 'Warriors', record: '15-16', gb: '11', streak: 'L3', last10: '4-6' },
-      { rank: 12, team: 'Jazz', record: '8-23', gb: '18', streak: 'W1', last10: '4-6' },
-      { rank: 13, team: 'Pelicans', record: '8-24', gb: '18.5', streak: 'L6', last10: '1-9' },
-      { rank: 14, team: 'Clippers', record: '6-23', gb: '19', streak: 'W1', last10: '2-8' },
+      { rank: 10, team: 'Warriors', record: '15-16', gb: '11', streak: 'L3', last10: '4-6' },
+      { rank: 11, team: 'Suns', record: '15-16', gb: '11', streak: 'L2', last10: '5-5' },
+      { rank: 12, team: 'Jazz', record: '8-24', gb: '18.5', streak: 'L1', last10: '3-7' },
+      { rank: 13, team: 'Pelicans', record: '8-25', gb: '19', streak: 'L7', last10: '1-9' },
+      { rank: 14, team: 'Clippers', record: '6-24', gb: '19.5', streak: 'L1', last10: '1-9' },
       { rank: 15, team: 'Kings', record: '4-25', gb: '21', streak: 'L3', last10: '2-8' },
     ] satisfies StandingRow[],
     saturdayScores: [
       {
-        matchup: 'Spurs at Knicks',
-        final: 'SA 93, NY 91',
-        star: 'Victor Wembanyama 41 PTS, 13 REB; Jalen Brunson 32 PTS, 7 REB',
+        matchup: 'Trail Blazers at Wizards',
+        final: 'WSH 123, POR 113',
+        star: 'Ja Morant 35 PTS, 8 REB, 9 AST; AJ Dybantsa 25 PTS',
       },
       {
-        matchup: 'Heat at Celtics',
-        final: 'BOS 131, MIA 85',
-        star: 'Jayson Tatum 30 PTS, 9 AST; Giannis Antetokounmpo 21 PTS, 7 REB',
+        matchup: 'Hornets at Hawks',
+        final: 'CHA 111, ATL 107',
+        star: 'Naz Reid 31 PTS, 10 REB; Onyeka Okongwu 29 PTS',
       },
       {
-        matchup: '76ers at Lakers',
-        final: 'PHI 126, LAL 104',
-        star: 'Tyrese Maxey 29 PTS; LeBron James 24 PTS, 12 REB, 6 AST',
+        matchup: 'Pacers at Jazz',
+        final: 'IND 118, UTAH 114',
+        star: 'Pascal Siakam 20 PTS, 8 AST; Lauri Markkanen 19 PTS, 8 REB',
       },
       {
-        matchup: 'Thunder at Timberwolves',
-        final: 'OKC 114, MIN 107',
-        star: 'Shai Gilgeous-Alexander 38 PTS, 7 AST; Jared McCain 31 PTS',
+        matchup: 'Pelicans at Nets',
+        final: 'BKN 113, NO 110',
+        star: 'Julius Randle 33 PTS, 9 REB; Zion Williamson 29 PTS',
       },
       {
-        matchup: 'Nuggets at Warriors',
-        final: 'DEN 116, GS 108',
-        star: 'Jamal Murray 27 PTS; Nikola Jokic 22 PTS, 14 REB, 14 AST',
+        matchup: 'Raptors at Magic',
+        final: 'ORL 94, TOR 84',
+        star: 'Desmond Bane 29 PTS, 6 AST; RJ Barrett 28 PTS, 9 REB',
+      },
+      {
+        matchup: 'Pistons at Bulls',
+        final: 'DET 115, CHI 106',
+        star: 'Isaiah Joe 28 PTS; Norman Powell 21 PTS',
+      },
+      {
+        matchup: 'Suns at Mavericks',
+        final: 'DAL 117, PHX 109',
+        star: 'Cooper Flagg 41 PTS, 7 REB, 15 AST; Devin Booker 31 PTS',
+      },
+      {
+        matchup: 'Grizzlies at Clippers',
+        final: 'MEM 122, LAC 100',
+        star: 'Taylor Hendricks 23 PTS; Cam Spencer 20 PTS, 11 AST',
       },
     ] satisfies ScoreLine[],
     saturdayNotes: [
       {
-        text: 'Christmas Day: Boston crushed the Heat 131-85. Tatum scored 30 with 9 assists, and the Celtics won their 11th straight.',
+        text: 'Cooper Flagg dropped 41 points and 15 assists as Dallas rallied from 14 down late in the third and beat Phoenix 117-109.',
+        links: [
+          {
+            label: 'Suns-Mavericks recap',
+            href: 'https://www.espn.com/nba/recap?gameId=401910193',
+          },
+        ],
+      },
+      {
+        text: 'Naz Reid scored a season-high 31, including the go-ahead basket with 1:05 left, as Charlotte beat Atlanta 111-107. The Hornets have won three straight and visit Miami tonight.',
+        links: [
+          {
+            label: 'Hornets-Hawks highlights',
+            href: 'https://www.espn.com/video/clip/_/id/50887068/game-highlights',
+          },
+          {
+            label: 'Hornets-Hawks recap',
+            href: 'https://www.espn.com/nba/recap?gameId=401910188',
+          },
+        ],
+      },
+      {
+        text: 'Ja Morant scored 35 with 8 rebounds and 9 assists, but Washington beat Portland 123-113. AJ Dybantsa scored 25, and Will Riley and Alex Sarr added 24 each.',
+        links: [
+          {
+            label: 'Trail Blazers-Wizards recap',
+            href: 'https://www.espn.com/nba/recap?gameId=401910187',
+          },
+        ],
+      },
+      {
+        text: 'Julius Randle scored 33 as Brooklyn held off New Orleans 113-110. Zion Williamson scored 29.',
+        links: [
+          {
+            label: 'Pelicans-Nets recap',
+            href: 'https://www.espn.com/nba/recap?gameId=401910190',
+          },
+        ],
+      },
+      {
+        text: 'The Heat did not play Saturday. Miami is still coming off Friday\'s 131-85 Christmas loss at Boston.',
         links: [
           {
             label: 'Heat-Celtics recap',
             href: 'https://www.espn.com/nba/recap?gameId=401909098',
           },
-          {
-            label: 'Heat-Celtics highlights',
-            href: 'https://www.espn.com/video/clip/_/id/50880029/game-highlights',
-          },
-        ],
-      },
-      {
-        text: 'Victor Wembanyama scored 41 points with 13 rebounds as the Spurs held off the Knicks 93-91 in their first meeting since the NBA Finals.',
-        links: [
-          {
-            label: 'Spurs-Knicks highlights',
-            href: 'https://www.espn.com/video/clip/_/id/50879675/game-highlights',
-          },
-        ],
-      },
-      {
-        text: 'LeBron James had 24 points, 12 rebounds and 6 assists in his return to Los Angeles as the 76ers beat the Lakers 126-104. He also briefly guarded Bronny James late.',
-        links: [
-          {
-            label: '76ers-Lakers highlights',
-            href: 'https://www.espn.com/video/clip/_/id/50881227/game-highlights',
-          },
-        ],
-      },
-      {
-        text: 'Shai Gilgeous-Alexander scored 38 and Jared McCain added a season-high 31 as Oklahoma City beat Minnesota 114-107.',
-        links: [
-          {
-            label: 'Thunder-Timberwolves highlights',
-            href: 'https://www.espn.com/video/clip/_/id/50881900/game-highlights',
-          },
-        ],
-      },
-      {
-        text: 'Nikola Jokic posted his 205th career regular-season triple-double, with 22 points, 14 rebounds and 14 assists, as Denver beat Golden State 116-108. Stephen Curry scored 23.',
-        links: [
-          {
-            label: 'Nuggets-Warriors highlights',
-            href: 'https://www.espn.com/video/clip/_/id/50882467/game-highlights',
-          },
         ],
       },
     ] satisfies NewsItem[],
     lastNightScorers: [
-      { name: 'Victor Wembanyama', team: 'SA', value: 41, unit: 'PTS', note: 'Plus 13 REB in a 93-91 win at New York' },
-      { name: 'Shai Gilgeous-Alexander', team: 'OKC', value: 38, unit: 'PTS', note: 'Plus 7 AST in a 114-107 win at Minnesota' },
-      { name: 'Jalen Brunson', team: 'NY', value: 32, unit: 'PTS', note: 'Plus 7 REB in a 93-91 loss vs San Antonio' },
-      { name: 'Jared McCain', team: 'OKC', value: 31, unit: 'PTS', note: 'Season high in a win at Minnesota' },
-      { name: 'Jayson Tatum', team: 'BOS', value: 30, unit: 'PTS', note: 'Plus 9 AST in a 131-85 win vs Miami' },
+      { name: 'Cooper Flagg', team: 'DAL', value: 41, unit: 'PTS', note: 'Plus 15 AST in a 117-109 win vs Phoenix' },
+      { name: 'Ja Morant', team: 'POR', value: 35, unit: 'PTS', note: 'Plus 8 REB, 9 AST in a 123-113 loss at Washington' },
+      { name: 'Julius Randle', team: 'BKN', value: 33, unit: 'PTS', note: 'Plus 9 REB in a 113-110 win vs New Orleans' },
+      { name: 'Naz Reid', team: 'CHA', value: 31, unit: 'PTS', note: 'Season high, plus 10 REB, in a 111-107 win at Atlanta' },
+      { name: 'Devin Booker', team: 'PHX', value: 31, unit: 'PTS', note: 'In a 117-109 loss at Dallas' },
     ] satisfies ScorerRow[],
     seasonLeaders: [
-      { name: 'Luka Doncic', team: 'LAL', value: 36.0, unit: 'PPG', note: 'Did not play Friday vs 76ers' },
-      { name: 'Victor Wembanyama', team: 'SA', value: 31.9, unit: 'PPG', note: '41 PTS, 13 REB Friday at New York' },
-      { name: 'Shai Gilgeous-Alexander', team: 'OKC', value: 30.7, unit: 'PPG', note: '38 PTS Friday at Minnesota' },
-      { name: 'Stephen Curry', team: 'GS', value: 28.7, unit: 'PPG', note: '23 PTS Friday vs Denver' },
-      { name: 'Jayson Tatum', team: 'BOS', value: 27.3, unit: 'PPG', note: '30 PTS, 9 AST Friday vs Miami' },
+      { name: 'Luka Doncic', team: 'LAL', value: 36.0, unit: 'PPG', note: 'Listed doubtful for Sunday vs Memphis, quadriceps' },
+      { name: 'Victor Wembanyama', team: 'SA', value: 31.9, unit: 'PPG', note: 'Listed doubtful for Sunday vs Atlanta, ankle' },
+      { name: 'Shai Gilgeous-Alexander', team: 'OKC', value: 30.7, unit: 'PPG', note: 'Ruled out for Sunday at Houston, ankle' },
+      { name: 'Stephen Curry', team: 'GS', value: 28.7, unit: 'PPG', note: 'Probable for Sunday vs Minnesota, right elbow management' },
+      { name: 'Jayson Tatum', team: 'BOS', value: 27.8, unit: 'PPG', note: '30 PTS, 9 AST Friday vs Miami' },
     ] satisfies ScorerRow[],
     starWatch: [
       {
@@ -663,7 +654,7 @@ export const dashboard = {
         ppg: 27.2,
         rpg: 12.4,
         apg: 5.1,
-        latest: 'Fri: 21 PTS, 7 REB, 1 AST in a 131-85 loss at Boston. Plays Charlotte Sunday, 6:00 PM ET.',
+        latest: 'Fri: 21 PTS, 7 REB, 1 AST in a 131-85 loss at Boston. Plays Charlotte today, 6:00 PM ET.',
         featured: true,
       },
       {
@@ -672,7 +663,7 @@ export const dashboard = {
         ppg: 36.0,
         rpg: 6.5,
         apg: 7.8,
-        latest: 'Did not play Friday vs Philadelphia. Last game Wednesday: 24 PTS, 2 REB, 8 AST in a 132-110 loss vs Denver.',
+        latest: 'Did not play Friday vs Philadelphia. Listed doubtful for Sunday vs Memphis with a quadriceps injury.',
       },
       {
         name: 'Stephen Curry',
@@ -680,7 +671,7 @@ export const dashboard = {
         ppg: 28.7,
         rpg: 3.9,
         apg: 3.9,
-        latest: 'Fri: 23 PTS, 3 REB, 2 AST in a 116-108 loss vs Denver',
+        latest: 'Fri: 23 PTS, 3 REB, 2 AST in a 116-108 loss vs Denver. Probable for Sunday vs Minnesota.',
       },
       {
         name: 'Shai Gilgeous-Alexander',
@@ -688,13 +679,13 @@ export const dashboard = {
         ppg: 30.7,
         rpg: 4.1,
         apg: 5.2,
-        latest: 'Fri: 38 PTS, 4 REB, 7 AST in a 114-107 win at Minnesota',
+        latest: 'Fri: 38 PTS, 4 REB, 7 AST in a 114-107 win at Minnesota. Ruled out for Sunday at Houston, ankle.',
       },
       {
         name: 'Jayson Tatum',
         team: 'BOS',
-        ppg: 27.3,
-        rpg: 7.4,
+        ppg: 27.8,
+        rpg: 7.0,
         apg: 6.9,
         latest: 'Fri: 30 PTS, 4 REB, 9 AST in a 131-85 win vs Miami',
       },
@@ -703,8 +694,8 @@ export const dashboard = {
         team: 'SA',
         ppg: 31.9,
         rpg: 12.7,
-        apg: 2.8,
-        latest: 'Fri: 41 PTS, 13 REB in a 93-91 win at New York',
+        apg: 2.9,
+        latest: 'Fri: 41 PTS, 13 REB in a 93-91 win at New York. Listed doubtful for Sunday vs Atlanta, ankle.',
       },
       {
         name: 'LeBron James',
@@ -712,7 +703,7 @@ export const dashboard = {
         ppg: 18.1,
         rpg: 6.6,
         apg: 6.5,
-        latest: 'Fri: 24 PTS, 12 REB, 6 AST in a 126-104 win at the Lakers',
+        latest: 'Fri: 24 PTS, 12 REB, 6 AST in a 126-104 win at the Lakers. Philadelphia plays at the Clippers tonight, 9:00 PM ET.',
       },
       {
         name: 'Nikola Jokic',
@@ -733,24 +724,29 @@ export const dashboard = {
     ] satisfies StarWatchRow[],
     injuries: [
       {
+        player: 'Shai Gilgeous-Alexander (OKC)',
+        status: 'OUT',
+        detail: 'Ankle; ruled out for Sunday at Houston',
+      },
+      {
         player: 'Luka Doncic (LAL)',
-        status: 'OUT',
-        detail: 'Quadriceps; ruled out for Friday vs 76ers',
-      },
-      {
-        player: 'Anthony Davis (WSH)',
         status: 'QUESTIONABLE',
-        detail: 'Back; questionable for Saturday vs Trail Blazers',
+        detail: 'Quadriceps; listed doubtful for Sunday vs Memphis',
       },
       {
-        player: 'Kyrie Irving (DAL)',
-        status: 'OUT',
-        detail: 'Knee; ruled out for Saturday vs Suns',
+        player: 'Victor Wembanyama (SA)',
+        status: 'QUESTIONABLE',
+        detail: 'Ankle; listed doubtful for Sunday vs Atlanta',
+      },
+      {
+        player: 'Stephen Curry (GS)',
+        status: 'PROBABLE',
+        detail: 'Right elbow injury management; probable for Sunday vs Minnesota',
       },
       {
         player: 'Joel Embiid (PHI)',
-        status: 'OUT',
-        detail: 'Left ankle sprain; ruled out Friday at Lakers',
+        status: 'QUESTIONABLE',
+        detail: 'Ankle; listed questionable for Sunday at the Clippers',
       },
       {
         player: 'Anthony Edwards (MIN)',
@@ -758,59 +754,58 @@ export const dashboard = {
         detail: 'Knee; aiming for a mid-to-late January return',
       },
       {
+        player: 'Kyrie Irving (DAL)',
+        status: 'OUT',
+        detail: 'Knee; ruled out for Saturday vs Suns',
+      },
+      {
         player: 'Damian Lillard (POR)',
         status: 'OUT',
         detail: 'Calf; awaiting clearance from the NBA fitness-to-play panel',
       },
-      {
-        player: 'Amari Williams (BOS)',
-        status: 'OUT',
-        detail: 'Teeth; listed out, with a return date of Dec 28',
-      },
     ] satisfies InjuryRow[],
     todayGames: [
-      { time: '1:00 PM', matchup: 'Trail Blazers at Wizards · League Pass' },
-      { time: '3:30 PM', matchup: 'Hornets at Hawks · League Pass' },
-      { time: '5:00 PM', matchup: 'Pacers at Jazz · League Pass' },
-      { time: '6:00 PM', matchup: 'Pelicans at Nets · League Pass' },
-      { time: '7:00 PM', matchup: 'Raptors at Magic · League Pass' },
-      { time: '8:00 PM', matchup: 'Pistons at Bulls · League Pass' },
-      { time: '8:00 PM', matchup: 'Suns at Mavericks · NBA TV' },
-      { time: '10:30 PM', matchup: 'Grizzlies at Clippers · League Pass' },
+      { time: '3:30 PM', matchup: 'Thunder at Rockets · League Pass' },
+      { time: '6:00 PM', matchup: 'Hornets at Heat · League Pass' },
+      { time: '6:00 PM', matchup: 'Wizards at Cavaliers · League Pass' },
+      { time: '6:00 PM', matchup: 'Nets at Knicks · League Pass' },
+      { time: '6:00 PM', matchup: 'Bucks at Magic · League Pass' },
+      { time: '6:00 PM', matchup: 'Jazz at Kings · League Pass' },
+      { time: '7:00 PM', matchup: 'Trail Blazers at Pistons · League Pass' },
+      { time: '7:00 PM', matchup: 'Hawks at Spurs · League Pass' },
+      { time: '8:00 PM', matchup: 'Pacers at Nuggets · League Pass' },
+      { time: '8:30 PM', matchup: 'Timberwolves at Warriors · League Pass' },
+      { time: '9:00 PM', matchup: '76ers at Clippers · League Pass' },
+      { time: '9:00 PM', matchup: 'Grizzlies at Lakers · NBA TV' },
     ],
   },
 
   cfb: {
     games: [
       {
-        round: 'New Mexico Bowl (Thu)',
-        final: 'Wyoming 34, Tulane 26',
-        story: 'Landon Sims had 3 total TDs',
+        round: 'Pinstripe Bowl (Sat)',
+        final: 'Northwestern 20, Virginia 14',
+        story: 'Alijah Jones broke up a fourth-down pass with 1:13 left',
       },
       {
-        round: 'Hawaiʻi Bowl (Thu)',
-        final: 'UNLV 47, San Diego State 25',
-        story: 'Jackson Arnold threw 4 TDs and ran for 119 yards',
+        round: 'Fenway Bowl (Sat)',
+        final: 'James Madison 31, Pittsburgh 17',
+        story: 'JC Evans threw 3 TDs and ran for another',
       },
       {
-        round: 'New Orleans Bowl (Wed)',
-        final: 'Louisiana 31, Jacksonville State 25',
-        story: 'Jack Moran threw for 211 yards; Steven Blanco ran for 104',
+        round: "Duke's Mayo Bowl (Sat)",
+        final: 'Illinois 35, North Carolina 14',
+        story: 'Dane Eisenmenger threw for 226 yards and 3 TDs',
       },
       {
-        round: 'Armed Forces Bowl (Wed)',
-        final: 'Air Force 31, UTSA 7',
-        story: 'Evan Medders ran for 88 yards and 2 TDs',
+        round: '68 Ventures Bowl (Sat)',
+        final: 'Marshall 41, Central Michigan 24',
+        story: 'TJ Lester ran for 130 yards and 3 TDs',
       },
       {
-        round: 'Poinsettia Bowl (Wed)',
-        final: 'Stanford 50, Oregon State 35',
-        story: 'Davis Warren threw for 349 yards and 2 TDs',
-      },
-      {
-        round: 'Frisco Bowl (Wed)',
-        final: 'New Mexico 34, Liberty 20',
-        story: 'Kiefer Sibley ran for 162 yards and a TD',
+        round: 'Cactus Bowl (Sat)',
+        final: 'UCF 24, Minnesota 3',
+        story: "UCF ended Minnesota's nine-game bowl winning streak",
       },
       {
         round: 'CFP First Round',
@@ -834,20 +829,24 @@ export const dashboard = {
       },
     ] satisfies CfbGame[],
     quarterfinals: [
-      'Miami vs Utah (Dec 30)',
-      'Iowa vs Notre Dame (Jan 1)',
-      'BYU vs Georgia (Jan 1)',
-      'Texas vs Wake Forest (Jan 1)',
+      'Miami vs Utah (Dec 30, 7:30 PM ET, TNT)',
+      'Iowa vs Notre Dame (Jan 1, 12:00 PM ET, TNT)',
+      'BYU vs Georgia (Jan 1, 4:00 PM ET, ABC/ESPN)',
+      'Texas vs Wake Forest (Jan 1, 8:00 PM ET, ESPN)',
     ],
-    byes: "No college football games Friday. Saturday bowls: Pinstripe Bowl, Virginia vs Northwestern, 12:00 PM ET; Fenway Bowl, James Madison vs Pittsburgh, 2:00 PM ET; Duke's Mayo Bowl, Illinois vs North Carolina, 3:30 PM ET; 68 Ventures Bowl, Marshall vs Central Michigan, 5:30 PM ET; Cactus Bowl, Minnesota vs UCF, 7:30 PM ET.",
+    byes: 'No college football games Sunday. Next bowls: Monday, Military Bowl, Army vs Virginia Tech, 2:00 PM ET on ESPN; Holiday Bowl, Duke vs Arizona, 5:00 PM ET on CW.',
     links: [
       {
-        label: 'Wyoming-Tulane highlights',
-        href: 'https://www.espn.com/video/clip/_/id/50875450/full-highlights',
+        label: 'Virginia-Northwestern highlights',
+        href: 'https://www.espn.com/video/clip/_/id/50886133/full-highlights',
       },
       {
-        label: 'UNLV-San Diego State highlights',
-        href: 'https://www.espn.com/video/clip/_/id/50876807/full-highlights',
+        label: 'James Madison-Pittsburgh highlights',
+        href: 'https://www.espn.com/video/clip/_/id/50887002/full-highlights',
+      },
+      {
+        label: 'Minnesota-UCF highlights',
+        href: 'https://www.espn.com/video/clip/_/id/50888853/full-highlights',
       },
     ] satisfies LinkRef[],
   },
@@ -855,6 +854,18 @@ export const dashboard = {
   nfl: {
     weekLabel: 'Week 16',
     games: [
+      {
+        date: 'Sat, Dec 26',
+        matchup: 'Bengals at Colts',
+        final: 'CIN 41, IND 23',
+        note: 'Samaje Perine ran for 137 yards and 2 TDs; Joe Burrow threw 4 TD passes',
+      },
+      {
+        date: 'Sat, Dec 26',
+        matchup: 'Commanders at Vikings',
+        final: 'WSH 17, MIN 10',
+        note: 'Jayden Daniels threw the go-ahead TD with 6:25 left',
+      },
       {
         date: 'Fri, Dec 25',
         matchup: 'Packers at Bears',
@@ -879,60 +890,38 @@ export const dashboard = {
         final: 'HOU 17, PHI 13',
         note: 'C.J. Stroud to Marvin Harrison Jr., 29-yard TD with 46 seconds left',
       },
-      {
-        date: 'Mon, Dec 21',
-        matchup: 'Patriots at Chiefs',
-        final: 'NE 23, KC 20',
-        note: 'Tommy DeVito to Hunter Henry TD with 8 seconds left',
-      },
-      {
-        date: 'Sun, Dec 20',
-        matchup: 'Dolphins at Packers',
-        final: 'GB 28, MIA 7',
-        note: 'Dolphins fall to 1-13',
-      },
     ] satisfies NflGame[],
     notes: [
       {
-        text: "Bears beat Packers 21-19 on Christmas Day and clinched a playoff spot. D'Andre Swift rushed for two second-half touchdowns. Chicago is 12-3.",
+        text: 'Bengals beat Colts 41-23 Saturday. Samaje Perine ran for a career-high 137 yards and two touchdowns, and Joe Burrow threw four touchdown passes. Cincinnati is 10-5 and leads the AFC North.',
         links: [
           {
-            label: 'Packers-Bears highlights',
-            href: 'https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights',
+            label: 'Bengals-Colts highlights',
+            href: 'https://www.espn.com/video/clip/_/id/50887739/game-highlights',
           },
         ],
       },
       {
-        text: 'Bills beat Broncos 24-20. Josh Allen threw a 46-yard touchdown to DJ Moore with 1:10 left. Buffalo is 13-2 and the AFC No. 1 seed. The win ended Denver\'s NFL-record run of 18 straight one-score wins.',
+        text: 'Commanders beat Vikings 17-10 Saturday. Jayden Daniels threw a 22-yard touchdown to Antonio Williams with 6:25 left, and Washington stayed alive in the NFC East. Minnesota is 10-5.',
         links: [
           {
-            label: 'Bills-Broncos highlights',
-            href: 'https://www.espn.com/video/clip/_/id/50881136/buffalo-bills-vs-denver-broncos-game-highlights',
+            label: 'Commanders-Vikings highlights',
+            href: 'https://www.espn.com/video/clip/_/id/50888941/commanders-score-17-unanswered-points-stun-vikings17-10',
           },
         ],
-      },
-      {
-        text: "Seahawks beat Rams 20-13 after Jarran Reed and Byron Murphy II stopped Matthew Stafford on fourth-and-1 from the Rams' 29. Seattle is 10-5.",
-        links: [
-          {
-            label: 'Rams-Seahawks highlights',
-            href: 'https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season',
-          },
-        ],
-      },
-      {
-        text: 'Saturday: Bengals (9-5) at Colts (4-10), 4:30 PM ET; Commanders (6-7-1) at Vikings (10-4), 8:00 PM ET. Both on NFL Network.',
       },
       {
         text: 'Division titles clinched: Bills, Jaguars, 49ers and Panthers. Bears and Lions have clinched playoff spots.',
       },
       {
-        text: 'Injury watch: Patriots QB Drake Maye is out (fibula). Lions WR Amon-Ra St. Brown (ribs) is questionable. Falcons RB Bijan Robinson (knee) is out for Sunday vs Tampa Bay. Bengals QB Joe Burrow (ribs) has no injury designation for Saturday at the Colts. Jaguars QB Trevor Lawrence cleared concussion protocol and will start Sunday at Dallas.',
+        text: 'Injury watch: Patriots QB Drake Maye is out (fibula). Lions WR Amon-Ra St. Brown (ribs) is questionable for Monday vs the Giants. Falcons RB Bijan Robinson (knee) is out for Sunday vs Tampa Bay. Trevor Lawrence cleared concussion protocol and will start Sunday at Dallas. Panthers CB Jaycee Horn (quadriceps) is on injured reserve and out Sunday at Pittsburgh.',
       },
     ] satisfies NewsItem[],
     today: [
-      { time: '4:30 PM', detail: 'Bengals at Colts · NFL Network' },
-      { time: '8:00 PM', detail: 'Commanders at Vikings · NFL Network' },
+      { time: '1:00 PM', detail: 'Buccaneers at Falcons, Chargers at Dolphins, Cardinals at Saints, Patriots at Jets, Panthers at Steelers, Browns at Ravens' },
+      { time: '4:05 PM', detail: 'Titans at Raiders · Fox' },
+      { time: '4:25 PM', detail: '49ers at Chiefs · CBS' },
+      { time: '8:20 PM', detail: 'Jaguars at Cowboys · NBC' },
     ],
     topSeeds: {
       afc: [
@@ -950,38 +939,38 @@ export const dashboard = {
 
   canes: {
     lastGame: {
-      headline: 'Golden Knights 4, Hurricanes 1',
-      when: 'Monday, Dec 21 (Canes did not play Tuesday through Friday)',
+      headline: 'Hurricanes 8, Penguins 2',
+      when: 'Saturday, Dec 26 vs Pittsburgh',
       recap:
-        "Mitch Marner scored twice as Vegas beat Carolina 4-1 in the Stanley Cup Final rematch. Vegas scored three goals in the first 10 minutes. Seth Jarvis scored Carolina's only goal, on the power play in the third period. Adin Hill made 34 saves.",
+        "Carolina scored five goals in the third period and beat Pittsburgh 8-2. Logan Stankoven and Jordan Martinook scored 20 seconds apart in that burst. Nikolaj Ehlers, Andrei Svechnikov, Eric Robinson, Seth Jarvis, Shayne Gostisbehere and Jackson Blake also scored. Taylor Hall's first of two third-period assists gave him 500 career assists. Pyotr Kochetkov stopped 15 shots. The Hurricanes outshot Pittsburgh 30-17.",
       links: [
         {
           label: 'Read the recap',
-          href: 'https://www.espn.com/nhl/recap?gameId=401892982',
+          href: 'https://www.espn.com/nhl/recap?gameId=401892999',
         },
         {
-          label: 'Watch highlights',
-          href: 'https://www.espn.com/video/clip/_/id/50855393/game-highlights',
+          label: 'Stankoven power-play goal',
+          href: 'https://www.espn.com/video/clip/_/id/50888215/logan-stankoven-capitalizes-power-play',
         },
       ] satisfies LinkRef[],
     },
-    record: '27-6-3',
-    points: 57,
-    standing: '1st in the East, 2nd in the NHL with 57 points, one behind Edmonton (58)',
+    record: '28-6-3',
+    points: 59,
+    standing: '1st in the East and 1st in the NHL with 59 points, one ahead of Edmonton (58)',
     last10: '7-3-0',
     recent: [
+      'W 8-2 vs Pittsburgh (Dec 26)',
       'L 1-4 at Vegas (Dec 21)',
       'W 4-3 at Colorado, OT (Dec 18)',
-      'L 0-1 at Utah (Dec 17)',
     ],
     leader: {
       name: 'Sebastian Aho',
-      line: '19 goals, 29 assists and 48 points in 36 games',
+      line: '19 goals, 30 assists and 49 points in 37 games',
     },
     injuries: [
-      "ESPN's NHL injury report Saturday morning does not list the Carolina Hurricanes",
+      "ESPN's NHL injury report Sunday morning does not list the Carolina Hurricanes",
     ],
-    nextGame: 'Tonight vs Pittsburgh, 7:00 PM ET',
+    nextGame: 'Monday vs Tampa Bay, 7:00 PM ET',
   },
 } as const
 

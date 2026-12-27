@@ -445,7 +445,7 @@ export default function App() {
                   aria-pressed={scorerMode === 'lastNight'}
                   onClick={() => setScorerMode('lastNight')}
                 >
-                  Fri, Dec 25
+                  Sat, Dec 26
                 </button>
                 <button
                   type="button"
@@ -482,7 +482,7 @@ export default function App() {
             </div>
           </div>
 
-          <h3>Most recent scores (Fri, Dec 25)</h3>
+          <h3>Most recent scores (Sat, Dec 26)</h3>
           <div className="table-wrap">
             <table>
               <thead>
