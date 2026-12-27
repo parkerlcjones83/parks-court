@@ -234,7 +234,7 @@ export const dashboard = {
       recap:
         "Jayson Tatum scored 30 points with 9 assists as Boston beat Miami 131-85 on Christmas Day and stretched its regular-season winning streak to 11. Derrick White added 20 and Payton Pritchard had 19. Giannis Antetokounmpo led Miami with 21 points and 7 rebounds, and Bam Adebayo scored 10. Boston led 60-41 at halftime after hitting 7 of 13 from three in the first quarter, with Tatum scoring 20 in the first half. The Heat were outscored 22-2 to start the third, going 0-for-9 with seven turnovers before their first basket of the quarter. Miami shot 28-of-82 from the field and 13-of-44 from three. Boston shot 49-of-94 and 21-of-47 from three. It was Erik Spoelstra's first Christmas Day loss after winning his first nine.",
       voice:
-        "Oof. Celtics dropped 131 on the Heat on Christmas and won by 46. Giannis still led Miami with 21 and 7, but Boston was rolling, 11 straight. Heat are 20-11 and 3rd in the East, tied with Philly. Bounce-back spot is Sunday vs Charlotte, 6:00 PM ET.",
+        "Oof. Celtics dropped 131 on the Heat on Christmas and won by 46. Giannis still led Miami with 21 and 7, but Boston was rolling, 11 straight. Heat are 20-11 and 3rd in the East, tied with Philly. Bounce-back spot is today vs Charlotte, 6:00 PM ET.",
       links: [
         {
           label: 'Read the recap',
@@ -316,14 +316,14 @@ export const dashboard = {
       {
         date: 'Sun, Dec 27',
         time: '6:00 PM',
-        opponent: 'vs Charlotte Hornets (11-18)',
+        opponent: 'vs Charlotte Hornets (12-18)',
         tv: 'League Pass',
         featured: true,
       },
       {
         date: 'Tue, Dec 29',
         time: '8:00 PM',
-        opponent: 'at Dallas Mavericks (18-11)',
+        opponent: 'at Dallas Mavericks (19-11)',
         tv: 'NBC',
       },
       {
@@ -335,19 +335,19 @@ export const dashboard = {
       {
         date: 'Sat, Jan 2',
         time: '7:00 PM',
-        opponent: 'at New Orleans Pelicans (8-24)',
+        opponent: 'at New Orleans Pelicans (8-25)',
         tv: 'GCSEN',
       },
       {
         date: 'Tue, Jan 5',
         time: '7:30 PM',
-        opponent: 'vs Memphis Grizzlies (21-11)',
+        opponent: 'vs Memphis Grizzlies (22-11)',
         tv: 'DAZN MEM',
       },
       {
         date: 'Thu, Jan 7',
         time: '7:30 PM',
-        opponent: 'at Brooklyn Nets (11-19)',
+        opponent: 'at Brooklyn Nets (12-19)',
         tv: 'DAZN (YES)',
       },
     ] satisfies UpcomingGame[],
