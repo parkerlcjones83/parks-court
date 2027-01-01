@@ -180,7 +180,7 @@ export default function App() {
                     <tr key={game.date}>
                       <td>{game.date}</td>
                       <td>{game.opponent}</td>
-                      <td className={game.result === 'W' ? 'win' : 'loss'}>
+                      <td className={(game.result as 'W' | 'L') === 'W' ? 'win' : 'loss'}>
                         {game.result} {game.score}
                       </td>
                       <td>{game.note}</td>
@@ -371,7 +371,7 @@ export default function App() {
                     <strong>
                       {game.date} · {game.opp}
                     </strong>
-                    <span className={game.result === 'W' ? 'win' : 'loss'}>
+                    <span className={(game.result as 'W' | 'L') === 'W' ? 'win' : 'loss'}>
                       {game.result} · {game.fg} FG
                     </span>
                   </header>
@@ -673,7 +673,7 @@ export default function App() {
             <div>
               <h3>Today&apos;s slate (ET)</h3>
               <div className="game-grid">
-                {dashboard.nfl.today.map((game) => (
+                {(dashboard.nfl.today as readonly { time: string; detail: string }[]).map((game) => (
                   <div className="game-chip" key={game.time}>
                     <span>{game.time}</span>
                     <strong>{game.detail}</strong>
